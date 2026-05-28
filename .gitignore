@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+colombo_leads_*.csv
+colombo_leads_*.json
+/tmp/leads/
